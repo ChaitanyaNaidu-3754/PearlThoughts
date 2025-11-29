@@ -2,7 +2,7 @@
   "name": "frontend",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://<YOUR_GITHUB_USERNAME>.github.io/<YOUR_REPO_NAME>",
+  "homepage": "https://ChaitanyaNaidu-3754.github.io/PearlThoughts",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
